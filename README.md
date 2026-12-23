@@ -425,6 +425,6 @@ scripts/          Lanzador local
 
 ## Contexto
 
-Proyecto del equipo Silver Minds para Hack4Seniors UDD, octubre de 2026. El repositorio se
+Proyecto del equipo Silver Minds para la hackathon Hack4Seniors UDD (La Nave UDD, octubre de 2026). El repositorio se
 creó y desarrolló durante el evento. Todavía no tiene licencia: mientras no se agregue
 una, el código no se puede reutilizar sin permiso del equipo.
